@@ -1,0 +1,17 @@
+[
+  {"user_id": 101, "user_name": "Rahul Sharma", "city": "Mumbai", "membership": "Gold", "signup_date": "2024-06-15"},
+  {"user_id": 102, "user_name": "Priya Singh", "city": "Delhi", "membership": "Gold", "signup_date": "2024-07-20"},
+  {"user_id": 103, "user_name": "Amit Kumar", "city": "Bangalore", "membership": "Regular", "signup_date": "2024-08-10"},
+  {"user_id": 104, "user_name": "Sneha Patel", "city": "Mumbai", "membership": "Regular", "signup_date": "2024-09-05"},
+  {"user_id": 105, "user_name": "Vikram Reddy", "city": "Hyderabad", "membership": "Gold", "signup_date": "2024-10-01"},
+  {"user_id": 106, "user_name": "Anjali Verma", "city": "Pune", "membership": "Regular", "signup_date": "2024-11-12"},
+  {"user_id": 107, "user_name": "Rohan Gupta", "city": "Delhi", "membership": "Gold", "signup_date": "2024-12-05"},
+  {"user_id": 108, "user_name": "Kavya Nair", "city": "Bangalore", "membership": "Gold", "signup_date": "2025-01-08"},
+  {"user_id": 109, "user_name": "Arjun Desai", "city": "Mumbai", "membership": "Regular", "signup_date": "2025-02-14"},
+  {"user_id": 110, "user_name": "Meera Iyer", "city": "Chennai", "membership": "Gold", "signup_date": "2025-03-20"},
+  {"user_id": 111, "user_name": "Sanjay Mehta", "city": "Hyderabad", "membership": "Regular", "signup_date": "2025-04-10"},
+  {"user_id": 112, "user_name": "Pooja Kapoor", "city": "Delhi", "membership": "Gold", "signup_date": "2025-05-15"},
+  {"user_id": 113, "user_name": "Karan Joshi", "city": "Pune", "membership": "Regular", "signup_date": "2025-06-22"},
+  {"user_id": 114, "user_name": "Divya Rao", "city": "Bangalore", "membership": "Gold", "signup_date": "2025-07-30"},
+  {"user_id": 115, "user_name": "Nikhil Saxena", "city": "Mumbai", "membership": "Regular", "signup_date": "2025-08-18"}
+]
